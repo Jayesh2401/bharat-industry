@@ -1,0 +1,78 @@
+{
+  "nav": ["Industries", "Solutions", "Process", "Contact"],
+  "hero": {
+    "badge": "Industrial Technology Platform",
+    "title": "Smarter Manufacturing For Modern Bharat",
+    "description": "We build resilient digital systems for factories, supply chains, and energy operations with speed, scale, and reliability.",
+    "primaryCta": "Book Discovery Call",
+    "secondaryCta": "View Capabilities",
+    "highlights": [
+      "AI-enabled monitoring",
+      "Cloud-native operations",
+      "24/7 engineering support"
+    ]
+  },
+  "stats": [
+    { "value": "120+", "label": "Enterprise Deployments" },
+    { "value": "42%", "label": "Average Productivity Lift" },
+    { "value": "98.7%", "label": "System Uptime" },
+    { "value": "18", "label": "Industry Verticals" }
+  ],
+  "industries": {
+    "title": "Industries We Power",
+    "description": "Integrated systems designed for high-compliance and high-throughput environments.",
+    "cards": [
+      {
+        "title": "Automotive",
+        "description": "Connected production lines with downtime prediction and quality intelligence.",
+        "tag": "High-volume"
+      },
+      {
+        "title": "Pharma",
+        "description": "Regulatory-first data architecture with precision batch traceability.",
+        "tag": "Compliance"
+      },
+      {
+        "title": "Energy",
+        "description": "Grid and plant analytics with actionable decision models for operators.",
+        "tag": "Mission-critical"
+      },
+      {
+        "title": "Logistics",
+        "description": "Real-time warehousing and route optimization for resilient delivery flow.",
+        "tag": "Real-time"
+      }
+    ]
+  },
+  "process": {
+    "title": "Execution Framework",
+    "steps": [
+      {
+        "title": "Diagnose",
+        "description": "We audit plant systems, data maturity, and operational bottlenecks in two weeks."
+      },
+      {
+        "title": "Design",
+        "description": "A future-state architecture blueprint aligned to ROI and security constraints."
+      },
+      {
+        "title": "Deploy",
+        "description": "Phased implementation with measurable milestones and operator onboarding."
+      },
+      {
+        "title": "Scale",
+        "description": "Continuous optimization using shared dashboards and innovation sprints."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Ready To Upgrade Operations?",
+    "description": "Start with a focused technical workshop and get a roadmap in 10 business days.",
+    "button": "Start Project"
+  },
+  "footer": {
+    "brand": "Bharat Industry",
+    "note": "Built for speed, scale, and reliability.",
+    "links": ["Privacy", "Terms", "LinkedIn"]
+  }
+}

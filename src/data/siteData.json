@@ -1,0 +1,521 @@
+{
+  "brand": {
+    "short": "BI",
+    "name": "Bharat Industry",
+    "tagline": "Precision Engineering",
+    "logo": "/logo.png"
+  },
+  "header": {
+    "phone": "+1234567890",
+    "cta": { "label": "Request Quote", "to": "/contact" },
+    "nav": [
+      { "name": "Home", "path": "/" },
+      { "name": "About", "path": "/about" },
+      { "name": "Products", "path": "/products" },
+      { "name": "Infrastructure", "path": "/infrastructure" },
+      { "name": "Industries", "path": "/industries" },
+      { "name": "Blog", "path": "/blog" },
+      { "name": "Contact", "path": "/contact" }
+    ]
+  },
+  "footer": {
+    "summary": "Bharat Industry supplies precision-machined components, fabrication systems, and production-ready assemblies for industrial buyers who need reliable quality, documented processes, and fast manufacturing support.",
+    "columns": [
+      {
+        "title": "Company",
+        "links": [
+          { "label": "About Us", "to": "/about" },
+          { "label": "Infrastructure", "to": "/infrastructure" },
+          { "label": "Industries", "to": "/industries" },
+          { "label": "Blog", "to": "/blog" }
+        ]
+      },
+      {
+        "title": "Products",
+        "links": [
+          { "label": "All Products", "to": "/products" },
+          { "label": "CNC Machinery", "to": "/products/cnc-machinery" },
+          { "label": "Fabrication Tools", "to": "/products/fabrication-tools" },
+          { "label": "Industrial Parts", "to": "/products/industrial-parts" }
+        ]
+      },
+      {
+        "title": "Quick Links",
+        "links": [
+          { "label": "Contact Us", "to": "/contact" },
+          { "label": "Careers", "href": "#" },
+          { "label": "Quality Policy", "href": "#" },
+          { "label": "Privacy Policy", "href": "#" }
+        ]
+      }
+    ],
+    "contact": {
+      "address": "123 Industrial Ave, Manufacturing District, MI 48201",
+      "phone": "+1 (234) 567-8900",
+      "email": "info@bharatindustry.com"
+    },
+    "social": ["Linkedin", "Twitter", "Facebook"]
+  },
+  "products": [
+    {
+      "id": "cnc-machinery",
+      "title": "CNC Machining Centers",
+      "description": "High-precision CNC machining centers built for repeatable tolerances, fast setup changeovers, and multi-part industrial production.",
+      "heroText": "Multi-axis machining systems configured for automotive, engineering, and export-grade manufacturing lines.",
+      "image": "https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=1200&q=80",
+      "category": "cnc",
+      "categoryLabel": "CNC Systems",
+      "industry": "manufacturing",
+      "industryLabel": "Manufacturing",
+      "machineCount": "18 lines",
+      "materialType": "Steel, aluminum, cast iron",
+      "sizeRange": "Up to 1800 x 900 mm",
+      "features": [
+        "5-axis contour machining support",
+        "Automatic tool changer with low downtime",
+        "In-process probing for repeatable quality",
+        "Batch and prototype programs supported"
+      ],
+      "applications": [
+        "Precision housings",
+        "Automotive fixtures",
+        "Pump and valve bodies",
+        "Industrial machine sub-assemblies"
+      ],
+      "industriesServed": [
+        "Automotive",
+        "General manufacturing",
+        "Energy systems",
+        "Process equipment"
+      ],
+      "specifications": [
+        { "label": "Machine Count", "value": "18 machining centers" },
+        { "label": "Tolerance", "value": "+/- 0.01 mm" },
+        { "label": "Material Range", "value": "MS, SS, aluminum, CI" },
+        { "label": "Batch Capacity", "value": "Prototype to 10,000 units" }
+      ]
+    },
+    {
+      "id": "fabrication-tools",
+      "title": "Fabrication Tooling",
+      "description": "Production-grade fabrication tooling for bending, forming, welding, and structural assembly with dependable shop-floor durability.",
+      "heroText": "Fabrication tooling packages tailored for heavy fabrication, construction equipment, and industrial sheet metal work.",
+      "image": "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1200&q=80",
+      "category": "fabrication",
+      "categoryLabel": "Fabrication",
+      "industry": "construction",
+      "industryLabel": "Construction",
+      "machineCount": "24 stations",
+      "materialType": "Mild steel and alloy steel",
+      "sizeRange": "Sheet thickness 1 to 20 mm",
+      "features": [
+        "Heavy-duty clamps and fixtures",
+        "Stable repeatability across production runs",
+        "Tool steel contact surfaces",
+        "Suitable for high-volume job work"
+      ],
+      "applications": [
+        "Structural fabrication",
+        "Boiler support fabrication",
+        "Construction assemblies",
+        "Weld shop tooling"
+      ],
+      "industriesServed": [
+        "Construction",
+        "Infrastructure",
+        "Industrial fabrication",
+        "OEM support"
+      ],
+      "specifications": [
+        { "label": "Tooling Sets", "value": "24 active stations" },
+        { "label": "Thickness Support", "value": "1 to 20 mm" },
+        { "label": "Material Grade", "value": "IS 2062, EN8, alloy steel" },
+        { "label": "Production Mode", "value": "Custom and repeat orders" }
+      ]
+    },
+    {
+      "id": "industrial-parts",
+      "title": "Industrial Parts",
+      "description": "Custom-manufactured industrial parts for critical assemblies where dimensional accuracy, surface finish, and long-life performance matter.",
+      "heroText": "Replacement and OEM parts supplied with drawing-based manufacturing, traceability, and dispatch-ready inspection records.",
+      "image": "https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?auto=format&fit=crop&w=1200&q=80",
+      "category": "parts",
+      "categoryLabel": "Custom Parts",
+      "industry": "automotive",
+      "industryLabel": "Automotive",
+      "machineCount": "32 cells",
+      "materialType": "Ferrous and non-ferrous alloys",
+      "sizeRange": "20 mm to 1500 mm",
+      "features": [
+        "Drawing-to-dispatch execution",
+        "Surface treatment support",
+        "Inspection reports with every lot",
+        "Suitable for repetitive OEM schedules"
+      ],
+      "applications": [
+        "Transmission components",
+        "Wear parts",
+        "Shafts and flanges",
+        "Assembly-ready kits"
+      ],
+      "industriesServed": [
+        "Automotive",
+        "Heavy engineering",
+        "Mining support",
+        "Agricultural equipment"
+      ],
+      "specifications": [
+        {
+          "label": "Production Cells",
+          "value": "32 machining and finishing cells"
+        },
+        { "label": "Size Range", "value": "20 mm to 1500 mm" },
+        { "label": "Finish Options", "value": "Blackening, zinc, powder coat" },
+        { "label": "Inspection", "value": "100% critical dimension checks" }
+      ]
+    },
+    {
+      "id": "precision-tools",
+      "title": "Precision Measurement Tools",
+      "description": "Advanced measuring and inspection tools used to maintain consistency across precision machining, assembly, and validation workflows.",
+      "heroText": "Quality-control instruments selected for industrial calibration routines, final inspection stations, and repeat-process validation.",
+      "image": "https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=1200&q=80",
+      "category": "automation",
+      "categoryLabel": "Inspection Tools",
+      "industry": "manufacturing",
+      "industryLabel": "Manufacturing",
+      "machineCount": "12 labs",
+      "materialType": "Carbide, stainless steel, granite base",
+      "sizeRange": "Bench to full inspection room",
+      "features": [
+        "Calibration-ready inspection kits",
+        "Stable lab-grade mounting systems",
+        "Supports first-off and final inspection",
+        "Easy integration into QA workflow"
+      ],
+      "applications": [
+        "Gauge validation",
+        "Fixture alignment",
+        "Batch inspection",
+        "Customer pre-dispatch approval"
+      ],
+      "industriesServed": [
+        "Precision engineering",
+        "Manufacturing",
+        "Defense support",
+        "Automation systems"
+      ],
+      "specifications": [
+        { "label": "Inspection Labs", "value": "12 dedicated QA bays" },
+        {
+          "label": "Accuracy Class",
+          "value": "Micron-level inspection support"
+        },
+        { "label": "Material Type", "value": "SS, carbide, granite base" },
+        { "label": "Use Case", "value": "Incoming, in-process, final QA" }
+      ]
+    },
+    {
+      "id": "welding-equipment",
+      "title": "Welding Systems",
+      "description": "Industrial welding systems configured for structural fabrication, repetitive assemblies, and dependable weld quality at production scale.",
+      "heroText": "Heavy-duty welding solutions with fixture compatibility, robust duty cycles, and production-focused operating stability.",
+      "image": "https://images.unsplash.com/photo-1513828583688-c52646db42da?auto=format&fit=crop&w=1200&q=80",
+      "category": "fabrication",
+      "categoryLabel": "Welding",
+      "industry": "construction",
+      "industryLabel": "Construction",
+      "machineCount": "14 bays",
+      "materialType": "MS, SS, structural alloy",
+      "sizeRange": "Components up to 6 meters",
+      "features": [
+        "MIG, TIG, and arc welding support",
+        "Continuous-duty fabrication setup",
+        "Fixture-compatible station design",
+        "Suited for medium and heavy assemblies"
+      ],
+      "applications": [
+        "Frame structures",
+        "Mounting brackets",
+        "Skid fabrication",
+        "Industrial support assemblies"
+      ],
+      "industriesServed": [
+        "Construction",
+        "Material handling",
+        "Plant engineering",
+        "Process skids"
+      ],
+      "specifications": [
+        { "label": "Welding Bays", "value": "14 production bays" },
+        { "label": "Assembly Length", "value": "Up to 6 meters" },
+        { "label": "Material Support", "value": "MS, SS, alloy steel" },
+        {
+          "label": "Output Mode",
+          "value": "Fabricated and finished assemblies"
+        }
+      ]
+    },
+    {
+      "id": "heavy-machinery",
+      "title": "Heavy Equipment Parts",
+      "description": "Rugged heavy equipment parts engineered for abrasive use, field replacement cycles, and reliable performance under load.",
+      "heroText": "Heavy-duty parts supplied for earthmoving, mining, and construction systems where uptime and material durability are critical.",
+      "image": "https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=1200&q=80",
+      "category": "parts",
+      "categoryLabel": "Heavy Parts",
+      "industry": "construction",
+      "industryLabel": "Construction",
+      "machineCount": "20 cells",
+      "materialType": "Wear-resistant alloy and forged steel",
+      "sizeRange": "50 mm to 2200 mm",
+      "features": [
+        "High-strength replacement components",
+        "Wear-focused metallurgy options",
+        "Drawing and sample-based development",
+        "Dispatch with inspection traceability"
+      ],
+      "applications": [
+        "Excavator wear parts",
+        "Crusher components",
+        "Loader attachments",
+        "Mining conveyor supports"
+      ],
+      "industriesServed": [
+        "Construction",
+        "Mining",
+        "Cement plants",
+        "Material handling"
+      ],
+      "specifications": [
+        { "label": "Production Cells", "value": "20 heavy-part cells" },
+        { "label": "Size Range", "value": "50 mm to 2200 mm" },
+        { "label": "Material Grade", "value": "Forged steel, Hardox, alloy" },
+        { "label": "Service Model", "value": "OEM and aftermarket support" }
+      ]
+    }
+  ],
+  "home": {
+    "hero": {
+      "title": "Engineering Excellence in Industrial Manufacturing",
+      "description": "Delivering precision-engineered solutions with cutting-edge technology and unmatched quality standards for over 25 years.",
+      "image": "https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=1400&q=80",
+      "primaryCta": { "label": "Get a Quote", "to": "/contact" },
+      "secondaryCta": { "label": "View Products", "to": "/products" }
+    },
+    "trust": [
+      {
+        "icon": "Award",
+        "title": "ISO Certified",
+        "subtitle": "Documented quality systems"
+      },
+      {
+        "icon": "Factory",
+        "title": "25+ Years",
+        "subtitle": "Deep production experience"
+      },
+      {
+        "icon": "Users",
+        "title": "500+ Clients",
+        "subtitle": "OEM and industrial buyers"
+      },
+      {
+        "icon": "Globe",
+        "title": "20+ Countries",
+        "subtitle": "Reliable export dispatches"
+      }
+    ],
+    "about": {
+      "title": "Leading Industrial Manufacturing Since 1999",
+      "description": "We specialize in precision engineering and manufacturing solutions that power industries worldwide.",
+      "image": "https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?auto=format&fit=crop&w=1200&q=80",
+      "features": [
+        {
+          "title": "Advanced Machinery",
+          "text": "Latest CNC and automation technology"
+        },
+        {
+          "title": "Quality Assurance",
+          "text": "ISO certified processes and standards"
+        },
+        {
+          "title": "Global Shipping",
+          "text": "Reliable delivery to 20+ countries"
+        }
+      ]
+    },
+    "why": [
+      {
+        "icon": "Cog",
+        "title": "Precision Engineering",
+        "description": "Advanced manufacturing with tight tolerances and quality control"
+      },
+      {
+        "icon": "Award",
+        "title": "Quality Certified",
+        "description": "ISO 9001:2015 certified processes and international standards"
+      },
+      {
+        "icon": "Truck",
+        "title": "Timely Delivery",
+        "description": "Efficient logistics and on-time delivery planning"
+      },
+      {
+        "icon": "Shield",
+        "title": "Global Presence",
+        "description": "Serving clients across 20+ countries worldwide"
+      }
+    ],
+    "industries": [
+      { "icon": "Car", "name": "Automotive" },
+      { "icon": "Construction", "name": "Construction" },
+      { "icon": "Fuel", "name": "Oil & Gas" },
+      { "icon": "Factory", "name": "Manufacturing" },
+      { "icon": "Zap", "name": "Energy" }
+    ]
+  },
+  "about": {
+    "hero": {
+      "title": "About Bharat Industry",
+      "description": "For over 25 years, we have delivered precision-engineered solutions that power industries worldwide.",
+      "image": "https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?auto=format&fit=crop&w=1200&q=80"
+    },
+    "values": [
+      {
+        "icon": "Award",
+        "title": "Quality First",
+        "description": "ISO certified processes that hold every batch to the same documented standards."
+      },
+      {
+        "icon": "TrendingUp",
+        "title": "Continuous Improvement",
+        "description": "Regular upgrades in tooling, machining strategy, and inspection readiness."
+      },
+      {
+        "icon": "Target",
+        "title": "Customer Focus",
+        "description": "Commercially practical solutions built around timelines, drawings, and repeat orders."
+      }
+    ],
+    "timeline": [
+      {
+        "year": "1999",
+        "title": "Company Founded",
+        "description": "Started operations with a compact machine shop and a small skilled team."
+      },
+      {
+        "year": "2005",
+        "title": "ISO Certification",
+        "description": "Introduced structured quality systems and process-based production controls."
+      },
+      {
+        "year": "2012",
+        "title": "Global Expansion",
+        "description": "Scaled exports and began servicing repeat industrial clients overseas."
+      },
+      {
+        "year": "2018",
+        "title": "Facility Expansion",
+        "description": "Expanded capacity with dedicated machining, fabrication, and QA areas."
+      },
+      {
+        "year": "2024",
+        "title": "Digital Transformation",
+        "description": "Adopted process monitoring, faster dispatch planning, and production visibility tools."
+      }
+    ]
+  },
+  "industriesPage": {
+    "items": [
+      {
+        "icon": "Car",
+        "title": "Automotive",
+        "description": "Precision-engineered components and tooling for automotive assemblies, fixtures, and line support equipment.",
+        "image": "https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?auto=format&fit=crop&w=1200&q=80",
+        "capabilities": [
+          "Engine components",
+          "Transmission parts",
+          "Custom tooling",
+          "Quality control"
+        ]
+      },
+      {
+        "icon": "Construction",
+        "title": "Construction",
+        "description": "Heavy-duty fabricated parts, fixtures, and replacement components for field and plant equipment.",
+        "image": "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1200&q=80",
+        "capabilities": [
+          "Heavy equipment parts",
+          "Structural fabrication",
+          "Custom tools",
+          "Maintenance parts"
+        ]
+      },
+      {
+        "icon": "Fuel",
+        "title": "Oil & Gas",
+        "description": "Specialized components designed for corrosive service conditions and reliability-critical industrial environments.",
+        "image": "https://images.unsplash.com/photo-1513828583688-c52646db42da?auto=format&fit=crop&w=1200&q=80",
+        "capabilities": [
+          "Drilling parts",
+          "Pipeline components",
+          "Valve manufacturing",
+          "Safety systems"
+        ]
+      }
+    ]
+  },
+  "infrastructure": {
+    "facilities": [
+      {
+        "label": "Zone 01",
+        "title": "Integrated Production Floor",
+        "description": "A planned layout for machining, fabrication, and dispatch movement with clean material flow.",
+        "image": "https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=1200&q=80"
+      },
+      {
+        "label": "Zone 02",
+        "title": "Advanced CNC Cell",
+        "description": "Dedicated multi-axis machining area for repeatable accuracy and short setup cycles.",
+        "image": "https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=1200&q=80"
+      },
+      {
+        "label": "Zone 03",
+        "title": "Inspection and QA Lab",
+        "description": "Inspection stations built for in-process validation, final checks, and lot traceability.",
+        "image": "https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1200&q=80"
+      }
+    ],
+    "machinery": [
+      { "name": "5-Axis CNC Machining Centers", "quantity": "15 Units" },
+      { "name": "CNC Lathes & Turning Centers", "quantity": "20 Units" },
+      { "name": "Wire EDM Machines", "quantity": "8 Units" },
+      { "name": "Precision Grinding Machines", "quantity": "12 Units" }
+    ]
+  },
+  "blog": {
+    "posts": [
+      {
+        "id": "industrial-ai",
+        "title": "Industrial AI in Manufacturing",
+        "excerpt": "How predictive systems are changing quality and uptime.",
+        "date": "2026-02-12",
+        "image": "https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1200&q=80"
+      },
+      {
+        "id": "lean-operations",
+        "title": "Lean Operations at Scale",
+        "excerpt": "Building repeatable process excellence across plants.",
+        "date": "2026-01-28",
+        "image": "https://images.unsplash.com/photo-1565791380709-49e529f5256d?auto=format&fit=crop&w=1200&q=80"
+      },
+      {
+        "id": "smart-facilities",
+        "title": "Designing Smart Facilities",
+        "excerpt": "Practical blueprint for Industry 4.0 readiness.",
+        "date": "2026-01-10",
+        "image": "https://images.unsplash.com/photo-1532619187608-e5375cab36aa?auto=format&fit=crop&w=1200&q=80"
+      }
+    ]
+  }
+}

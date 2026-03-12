@@ -1,0 +1,125 @@
+{
+  "hero": {
+    "badge": "About Industrial Excellence",
+    "title": "Engineering Industrial Excellence Since 1999",
+    "description": "For over 25 years, we have delivered precision-engineered industrial solutions that help manufacturers run safer, faster, and more reliably.",
+    "primaryCta": "Read Our Story",
+    "secondaryCta": "Partner With Us",
+    "panelTitle": "What defines us",
+    "image": "https://images.unsplash.com/photo-1565791380709-49e529f5256d?auto=format&fit=crop&w=1200&q=80",
+    "imageAlt": "Modern manufacturing facility",
+    "highlights": [
+      "ISO-first quality systems",
+      "Industry 4.0 modernization",
+      "Long-term client partnerships"
+    ]
+  },
+  "story": {
+    "title": "Our Story",
+    "description": "From a small workshop to a global industrial solutions provider, our growth has been driven by quality, innovation, and customer trust.",
+    "blocks": [
+      {
+        "title": "Quality First",
+        "description": "Certified processes and disciplined quality controls ensure dependable outcomes in every delivery."
+      },
+      {
+        "title": "Innovation Driven",
+        "description": "We invest in modern automation, data intelligence, and digital operations to improve efficiency."
+      },
+      {
+        "title": "Customer Focused",
+        "description": "We build long-term partnerships through transparent execution and measurable results."
+      }
+    ]
+  },
+  "values": {
+    "title": "Mission & Vision",
+    "description": "We combine engineering discipline and digital innovation to build future-ready industrial systems.",
+    "items": [
+      {
+        "title": "Our Mission",
+        "description": "Deliver world-class industrial solutions that empower operational excellence and sustained business growth."
+      },
+      {
+        "title": "Our Vision",
+        "description": "Become the global benchmark in industrial engineering and manufacturing modernization."
+      },
+      {
+        "title": "Safety & Compliance",
+        "description": "Embed regulatory and safety requirements into every phase of design, production, and support."
+      },
+      {
+        "title": "Sustainable Progress",
+        "description": "Adopt efficient processes and technology choices that reduce waste and improve long-term resilience."
+      }
+    ]
+  },
+  "journey": {
+    "title": "Our Journey",
+    "description": "Key milestones that shaped our growth and delivery capabilities.",
+    "milestones": [
+      {
+        "year": "1999",
+        "title": "Company Founded",
+        "description": "Started operations with a small engineering team and a quality-first mindset."
+      },
+      {
+        "year": "2005",
+        "title": "ISO Certification",
+        "description": "Achieved global quality compliance and standardized delivery systems."
+      },
+      {
+        "year": "2012",
+        "title": "Global Expansion",
+        "description": "Scaled exports and service coverage across major international markets."
+      },
+      {
+        "year": "2018",
+        "title": "Facility Expansion",
+        "description": "Expanded production capabilities to support enterprise-scale programs."
+      },
+      {
+        "year": "2024",
+        "title": "Digital Transformation",
+        "description": "Implemented Industry 4.0 architecture for predictive and connected operations."
+      }
+    ]
+  },
+  "team": {
+    "title": "Our Leadership Team",
+    "description": "Experienced professionals driving innovation, operations excellence, and long-term growth.",
+    "members": [
+      {
+        "initials": "JA",
+        "name": "John Anderson",
+        "role": "Chief Executive Officer",
+        "bio": "25+ years in industrial manufacturing and strategic operations leadership.",
+        "image": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=900&q=80"
+      },
+      {
+        "initials": "SW",
+        "name": "Sarah Williams",
+        "role": "Chief Technology Officer",
+        "bio": "Specialist in automation platforms and Industry 4.0 technology programs.",
+        "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=900&q=80"
+      },
+      {
+        "initials": "MC",
+        "name": "Michael Chen",
+        "role": "Head of Operations",
+        "bio": "Leads lean manufacturing systems, quality governance, and delivery optimization.",
+        "image": "https://images.unsplash.com/photo-1556157382-97eda2d62296?auto=format&fit=crop&w=900&q=80"
+      }
+    ]
+  },
+  "cta": {
+    "title": "Ready To Build Your Next Industrial Leap?",
+    "description": "Share your current challenges and we will prepare an execution roadmap with measurable ROI milestones.",
+    "button": "Book Strategy Session"
+  },
+  "footer": {
+    "brand": "Bharat Industry",
+    "note": "Precision engineering for modern industry.",
+    "links": ["Privacy", "Terms", "LinkedIn"]
+  }
+}

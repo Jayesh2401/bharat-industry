@@ -1,0 +1,24 @@
+{
+  "colors": {
+    "bg": "#f8fafc",
+    "surface": "#ffffff",
+    "surfaceAlt": "#f1f5f9",
+    "text": "#0f172a",
+    "textMuted": "#64748b",
+    "primary": "#0b3c5d",
+    "primarySoft": "#e2eef6",
+    "accent": "#1f6feb",
+    "cta": "#f97316",
+    "border": "#dbe4ee",
+    "dark": "#0b1f33"
+  },
+  "radius": {
+    "sm": "10px",
+    "md": "16px",
+    "lg": "28px"
+  },
+  "shadow": {
+    "sm": "0 8px 20px rgba(14, 44, 35, 0.08)",
+    "md": "0 16px 44px rgba(14, 44, 35, 0.14)"
+  }
+}
