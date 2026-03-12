@@ -1,6 +1,7 @@
 import { useRef } from 'react';
 import Container from '../components/common/Container';
 import BlogCard from '../components/cards/BlogCard';
+import Seo from '../components/common/Seo';
 import useGsapReveal from '../hooks/useGsapReveal';
 
 function BlogPage({ content }) {
@@ -9,6 +10,14 @@ function BlogPage({ content }) {
 
   return (
     <div ref={ref}>
+      <Seo
+        title="Blog and Industrial Insights"
+        description="Read Bharat Industry articles on industrial engineering, stainless steel work, process improvement, smart manufacturing, and production-focused steel solutions."
+        keywords="industrial blog, stainless steel work insights, steel manufacturing blog, precision engineering articles, fabrication industry trends"
+        path="/blog"
+        image={content.posts[0]?.image}
+      />
+
       <section className="page-hero blue small">
         <Container>
           <h1>Blog</h1>

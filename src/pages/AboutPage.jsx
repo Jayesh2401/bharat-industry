@@ -1,5 +1,6 @@
 import { useRef } from 'react';
 import Container from '../components/common/Container';
+import Seo from '../components/common/Seo';
 import Icon from '../components/shared/Icon';
 import useGsapReveal from '../hooks/useGsapReveal';
 
@@ -9,6 +10,14 @@ function AboutPage({ content }) {
 
   return (
     <div ref={ref}>
+      <Seo
+        title="About Bharat Industry"
+        description="Learn about Bharat Industry, a precision engineering and stainless steel work company serving industrial buyers with fabrication capability, quality systems, and manufacturing experience."
+        keywords="about Bharat Industry, stainless steel company, precision engineering company, steel fabrication manufacturer, industrial tools manufacturer"
+        path="/about"
+        image={content.hero.image}
+      />
+
       <section className="page-hero blue">
         <Container className="two-col">
           <div>

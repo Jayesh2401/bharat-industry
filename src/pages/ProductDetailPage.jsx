@@ -1,6 +1,7 @@
 import { Link, Navigate, useParams } from 'react-router-dom';
 import Container from '../components/common/Container';
 import Button from '../components/common/Button';
+import Seo from '../components/common/Seo';
 import ProductCard from '../components/cards/ProductCard';
 import Icon from '../components/shared/Icon';
 
@@ -15,6 +16,28 @@ function ProductDetailPage({ products }) {
 
   return (
     <div>
+      <Seo
+        title={product.title}
+        description={`${product.title} by Bharat Industry for ${product.industryLabel.toLowerCase()} applications. ${product.description}`}
+        keywords={`${product.title}, Bharat Industry, ${product.categoryLabel}, ${product.materialType}, ${product.industryLabel}, stainless steel work, industrial steel tools`}
+        path={`/products/${product.id}`}
+        image={product.image}
+        type="product"
+        structuredData={{
+          '@context': 'https://schema.org',
+          '@type': 'Product',
+          name: product.title,
+          description: product.description,
+          image: product.image,
+          brand: {
+            '@type': 'Brand',
+            name: 'Bharat Industry',
+          },
+          material: product.materialType,
+          category: product.categoryLabel,
+        }}
+      />
+
       <section className="page-hero blue small">
         <Container>
           <h1>{product.title}</h1>

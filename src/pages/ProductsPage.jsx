@@ -2,6 +2,7 @@ import { useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import Container from '../components/common/Container';
 import Button from '../components/common/Button';
+import Seo from '../components/common/Seo';
 import ProductCard from '../components/cards/ProductCard';
 import useGsapReveal from '../hooks/useGsapReveal';
 
@@ -39,6 +40,14 @@ function ProductsPage({ products }) {
 
   return (
     <div ref={ref}>
+      <Seo
+        title="Industrial Products, Steel Tools and Fabrication Solutions"
+        description="Browse Bharat Industry products including CNC systems, stainless steel work solutions, fabrication tooling, industrial parts, welding systems, and heavy engineering components."
+        keywords="industrial products, steel tools, fabrication solutions, stainless steel products, cnc machinery, welding systems, industrial parts"
+        path="/products"
+        image={products[0]?.image}
+      />
+
       <section className="page-hero blue small">
         <Container>
           <h1>Our Products</h1>

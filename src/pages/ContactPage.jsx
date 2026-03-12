@@ -1,6 +1,7 @@
 import { useRef } from 'react';
 import Container from '../components/common/Container';
 import Button from '../components/common/Button';
+import Seo from '../components/common/Seo';
 import Icon from '../components/shared/Icon';
 import useGsapReveal from '../hooks/useGsapReveal';
 
@@ -10,6 +11,13 @@ function ContactPage() {
 
   return (
     <div ref={ref}>
+      <Seo
+        title="Contact Bharat Industry"
+        description="Contact Bharat Industry for stainless steel work, industrial steel tools, fabrication requirements, custom components, and manufacturing quotes."
+        keywords="contact Bharat Industry, stainless steel work quote, industrial steel tools enquiry, fabrication quotation, manufacturing contact"
+        path="/contact"
+      />
+
       <section className="page-hero blue small">
         <Container>
           <h1>Contact Us</h1>

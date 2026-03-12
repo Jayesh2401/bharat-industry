@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { useRef } from 'react';
 import Container from '../components/common/Container';
 import Button from '../components/common/Button';
+import Seo from '../components/common/Seo';
 import Icon from '../components/shared/Icon';
 import ProductCard from '../components/cards/ProductCard';
 import IconBox from '../components/cards/IconBox';
@@ -13,6 +14,30 @@ function HomePage({ content, products }) {
 
   return (
     <div ref={ref}>
+      <Seo
+        title="Stainless Steel Work, Steel Tools and Industrial Manufacturing"
+        description="Bharat Industry delivers stainless steel work, steel tools, precision engineering, fabrication products, and industrial manufacturing solutions for buyers across automotive, construction, and process industries."
+        keywords="Bharat Industry, stainless steel work, steel tools, industrial manufacturing company, fabrication products, precision steel components, industrial engineering"
+        path="/"
+        image={content.hero.image}
+        structuredData={{
+          '@context': 'https://schema.org',
+          '@type': 'Organization',
+          name: 'Bharat Industry',
+          url: window.location.origin,
+          logo: `${window.location.origin}/logo.png`,
+          description:
+            'Bharat Industry manufactures stainless steel components, steel tools, fabrication systems, and industrial engineering products.',
+          makesOffer: {
+            '@type': 'Offer',
+            itemOffered: {
+              '@type': 'Product',
+              name: 'Stainless steel components, industrial steel tools, fabrication products',
+            },
+          },
+        }}
+      />
+
       <section className="hero-full">
         <img src={content.hero.image} alt="Industrial Factory" className="hero-bg" />
         <div className="hero-overlay" />

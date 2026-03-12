@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { useRef } from 'react';
 import Container from '../components/common/Container';
 import Button from '../components/common/Button';
+import Seo from '../components/common/Seo';
 import Icon from '../components/shared/Icon';
 import useGsapReveal from '../hooks/useGsapReveal';
 
@@ -11,6 +12,14 @@ function IndustriesPage({ content }) {
 
   return (
     <div ref={ref}>
+      <Seo
+        title="Industries We Serve"
+        description="Bharat Industry supplies stainless steel work, industrial steel tools, precision components, and fabrication products for automotive, construction, oil and gas, and manufacturing sectors."
+        keywords="industries served, stainless steel work for industry, steel tools supplier, automotive components, construction fabrication, oil and gas parts"
+        path="/industries"
+        image={content.items[0]?.image}
+      />
+
       <section className="page-hero blue small">
         <Container>
           <h1>Industries We Serve</h1>

@@ -1,6 +1,7 @@
 import { useRef } from 'react';
 import Container from '../components/common/Container';
 import IconBox from '../components/cards/IconBox';
+import Seo from '../components/common/Seo';
 import Icon from '../components/shared/Icon';
 import useGsapReveal from '../hooks/useGsapReveal';
 
@@ -10,6 +11,14 @@ function InfrastructurePage({ content }) {
 
   return (
     <div ref={ref}>
+      <Seo
+        title="Infrastructure and Manufacturing Facility"
+        description="Explore Bharat Industry infrastructure including CNC machinery, fabrication stations, inspection labs, and industrial production capacity for stainless steel work and engineering projects."
+        keywords="industrial infrastructure, cnc facility, stainless steel work facility, fabrication shop, engineering plant, industrial manufacturing infrastructure"
+        path="/infrastructure"
+        image={content.facilities[0]?.image}
+      />
+
       <section className="page-hero blue">
         <Container className="center" data-reveal>
           <h1>World-Class Infrastructure</h1>

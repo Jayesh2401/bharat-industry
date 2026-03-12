@@ -1,0 +1,21 @@
+{
+  "name": "Bharat Industry",
+  "short_name": "Bharat Industry",
+  "description": "Stainless steel work, industrial steel tools, fabrication solutions, and precision engineering products.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f3ee",
+  "theme_color": "#2f4858",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
