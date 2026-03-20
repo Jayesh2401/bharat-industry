@@ -910,7 +910,7 @@ main section {
 .journey-stepper::before {
   content: '';
   position: absolute;
-  left: 17px;
+  left: 25px;
   top: 0.5rem;
   bottom: 0.5rem;
   width: 2px;
@@ -1391,7 +1391,7 @@ textarea {
   }
 
   .journey-stepper::before {
-    left: 14px;
+    left: 22px;
   }
 
   .industry-showcase-image {
