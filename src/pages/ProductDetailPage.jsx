@@ -18,8 +18,8 @@ function ProductDetailPage({ products }) {
     <div>
       <Seo
         title={product.title}
-        description={`${product.title} by Bharat Industry for ${product.industryLabel.toLowerCase()} applications. ${product.description}`}
-        keywords={`${product.title}, Bharat Industry, ${product.categoryLabel}, ${product.materialType}, ${product.industryLabel}, stainless steel work, industrial steel tools`}
+        description={`${product.title} by Bharat Industries for ${product.industryLabel.toLowerCase()} applications. ${product.description}`}
+        keywords={`${product.title}, Bharat Industries, ${product.categoryLabel}, ${product.materialType}, ${product.industryLabel}, stainless steel components, industrial steel products`}
         path={`/products/${product.id}`}
         image={product.image}
         type="product"
@@ -31,7 +31,7 @@ function ProductDetailPage({ products }) {
           image: product.image,
           brand: {
             '@type': 'Brand',
-            name: 'Bharat Industry',
+            name: 'Bharat Industries',
           },
           material: product.materialType,
           category: product.categoryLabel,

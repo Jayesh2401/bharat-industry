@@ -14,10 +14,6 @@ function Header({ content, brand }) {
         <div className="header-main">
           <Link to="/" className="logo-wrap" onClick={() => setOpen(false)}>
             <img src={brand.logo} alt={brand.name} className="brand-logo" />
-            <div className="brand-copy">
-              <strong>{brand.name}</strong>
-              <span>{brand.tagline}</span>
-            </div>
           </Link>
 
           <nav className="desktop-nav">

@@ -12,9 +12,9 @@ function ContactPage() {
   return (
     <div ref={ref}>
       <Seo
-        title="Contact Bharat Industry"
-        description="Contact Bharat Industry for stainless steel work, industrial steel tools, fabrication requirements, custom components, and manufacturing quotes."
-        keywords="contact Bharat Industry, stainless steel work quote, industrial steel tools enquiry, fabrication quotation, manufacturing contact"
+        title="Contact Bharat Industries"
+        description="Contact Bharat Industries for stainless steel components, steel fabrication requirements, custom industrial parts, and manufacturing quotations."
+        keywords="contact Bharat Industries, steel fabrication quote, stainless steel components enquiry, industrial parts manufacturer contact, manufacturing quotation"
         path="/contact"
       />
 

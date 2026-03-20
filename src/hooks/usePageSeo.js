@@ -1,10 +1,10 @@
 import { useEffect } from 'react';
 
-const SITE_NAME = 'Bharat Industry';
+const SITE_NAME = 'Bharat Industries';
 const DEFAULT_DESCRIPTION =
-  'Bharat Industry manufactures stainless steel components, industrial steel tools, precision fabrication products, and engineering solutions for manufacturing, construction, and process industries.';
+  'Bharat Industries is a steel industry manufacturer delivering stainless steel components, steel fabrication, industrial parts, and precision engineering solutions for manufacturing, infrastructure, and process industries.';
 const DEFAULT_KEYWORDS =
-  'Bharat Industry, stainless steel work, steel tools, industrial steel products, precision engineering, fabrication tools, stainless steel components, industrial machinery parts';
+  'Bharat Industries, steel industry company, steel manufacturer, stainless steel components, steel fabrication company, industrial steel products, precision engineering, heavy fabrication, steel parts manufacturer';
 
 const ensureMeta = (selector, attributes = {}) => {
   let element = document.head.querySelector(selector);
@@ -68,14 +68,18 @@ function usePageSeo({
     ensureMeta('meta[name="description"]', { name: 'description' }).setAttribute('content', description);
     ensureMeta('meta[name="keywords"]', { name: 'keywords' }).setAttribute('content', keywords);
     ensureMeta('meta[name="robots"]', { name: 'robots' }).setAttribute('content', robots);
+    ensureMeta('meta[name="author"]', { name: 'author' }).setAttribute('content', SITE_NAME);
+    ensureMeta('meta[name="application-name"]', { name: 'application-name' }).setAttribute('content', SITE_NAME);
     ensureMeta('meta[property="og:title"]', { property: 'og:title' }).setAttribute(
       'content',
       title ? `${title} | ${SITE_NAME}` : SITE_NAME
     );
+    ensureMeta('meta[property="og:site_name"]', { property: 'og:site_name' }).setAttribute('content', SITE_NAME);
     ensureMeta('meta[property="og:description"]', { property: 'og:description' }).setAttribute('content', description);
     ensureMeta('meta[property="og:type"]', { property: 'og:type' }).setAttribute('content', type);
     ensureMeta('meta[property="og:url"]', { property: 'og:url' }).setAttribute('content', absoluteUrl(path));
     ensureMeta('meta[property="og:image"]', { property: 'og:image' }).setAttribute('content', absoluteUrl(image));
+    ensureMeta('meta[property="og:locale"]', { property: 'og:locale' }).setAttribute('content', 'en_IN');
     ensureMeta('meta[name="twitter:card"]', { name: 'twitter:card' }).setAttribute('content', 'summary_large_image');
     ensureMeta('meta[name="twitter:title"]', { name: 'twitter:title' }).setAttribute(
       'content',

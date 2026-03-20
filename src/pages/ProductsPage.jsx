@@ -41,9 +41,9 @@ function ProductsPage({ products }) {
   return (
     <div ref={ref}>
       <Seo
-        title="Industrial Products, Steel Tools and Fabrication Solutions"
-        description="Browse Bharat Industry products including CNC systems, stainless steel work solutions, fabrication tooling, industrial parts, welding systems, and heavy engineering components."
-        keywords="industrial products, steel tools, fabrication solutions, stainless steel products, cnc machinery, welding systems, industrial parts"
+        title="Steel Products, Fabrication Solutions and Industrial Components"
+        description="Browse Bharat Industries products including CNC systems, stainless steel components, fabrication tooling, welding systems, industrial parts, and heavy engineering solutions."
+        keywords="Bharat Industries products, steel products manufacturer, stainless steel components, fabrication solutions, cnc machinery, welding systems, industrial parts"
         path="/products"
         image={products[0]?.image}
       />

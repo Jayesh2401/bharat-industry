@@ -11,9 +11,9 @@ function AboutPage({ content }) {
   return (
     <div ref={ref}>
       <Seo
-        title="About Bharat Industry"
-        description="Learn about Bharat Industry, a precision engineering and stainless steel work company serving industrial buyers with fabrication capability, quality systems, and manufacturing experience."
-        keywords="about Bharat Industry, stainless steel company, precision engineering company, steel fabrication manufacturer, industrial tools manufacturer"
+        title="About Bharat Industries"
+        description="Learn about Bharat Industries, a steel industry company with precision engineering capability, stainless steel fabrication expertise, and dependable manufacturing systems for industrial buyers."
+        keywords="about Bharat Industries, steel industry company, stainless steel manufacturer, precision engineering company, steel fabrication manufacturer"
         path="/about"
         image={content.hero.image}
       />

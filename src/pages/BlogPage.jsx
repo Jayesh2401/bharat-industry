@@ -12,8 +12,8 @@ function BlogPage({ content }) {
     <div ref={ref}>
       <Seo
         title="Blog and Industrial Insights"
-        description="Read Bharat Industry articles on industrial engineering, stainless steel work, process improvement, smart manufacturing, and production-focused steel solutions."
-        keywords="industrial blog, stainless steel work insights, steel manufacturing blog, precision engineering articles, fabrication industry trends"
+        description="Read Bharat Industries articles on steel manufacturing, stainless steel fabrication, process improvement, industrial engineering, and production-focused steel solutions."
+        keywords="Bharat Industries blog, steel manufacturing blog, stainless steel fabrication insights, precision engineering articles, industrial process improvement"
         path="/blog"
         image={content.posts[0]?.image}
       />

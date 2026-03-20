@@ -1,6 +1,16 @@
 :root {
   --font-display: 'Sora', 'Segoe UI', sans-serif;
   --font-body: 'Manrope', 'Segoe UI', sans-serif;
+  --gradient-brand: linear-gradient(135deg, #1794eb 0%, #4cb7ff 52%, #9edfff 100%);
+  --gradient-accent: linear-gradient(135deg, #ffd34d 0%, #ffb347 48%, #ff8d4d 100%);
+  --gradient-brand-soft: linear-gradient(135deg, rgba(23, 148, 235, 0.1), rgba(255, 189, 74, 0.16));
+  --gradient-dark: linear-gradient(145deg, #0c3557 0%, #11649d 60%, #1794eb 100%);
+  --surface-frost: rgba(255, 255, 255, 0.9);
+  --surface-frost-strong: rgba(255, 255, 255, 0.96);
+  --line-soft: rgba(18, 52, 79, 0.08);
+  --line-mid: rgba(23, 148, 235, 0.18);
+  --shadow-soft: 0 18px 40px rgba(12, 53, 87, 0.08);
+  --shadow-card: 0 24px 54px rgba(12, 53, 87, 0.1);
   --space-xs: 0.5rem;
   --space-sm: 0.75rem;
   --space-md: 1rem;

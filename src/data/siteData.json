@@ -1,8 +1,8 @@
 {
   "brand": {
     "short": "BI",
-    "name": "Bharat Industry",
-    "tagline": "Precision Engineering",
+    "name": "Bharat Industries",
+    "tagline": "Steel Manufacturing and Fabrication Solutions",
     "logo": "/logo.png"
   },
   "header": {
@@ -19,7 +19,7 @@
     ]
   },
   "footer": {
-    "summary": "Bharat Industry supplies precision-machined components, fabrication systems, and production-ready assemblies for industrial buyers who need reliable quality, documented processes, and fast manufacturing support.",
+    "summary": "Bharat Industries supplies stainless steel components, fabrication systems, industrial parts, and production-ready assemblies for industrial buyers who need reliable quality, documented processes, and fast manufacturing support.",
     "columns": [
       {
         "title": "Company",
@@ -376,7 +376,7 @@
   },
   "about": {
     "hero": {
-      "title": "About Bharat Industry",
+      "title": "About Bharat Industries",
       "description": "For over 25 years, we have delivered precision-engineered solutions that power industries worldwide.",
       "image": "https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?auto=format&fit=crop&w=1200&q=80"
     },

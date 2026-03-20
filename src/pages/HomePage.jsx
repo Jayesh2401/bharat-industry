@@ -15,24 +15,27 @@ function HomePage({ content, products }) {
   return (
     <div ref={ref}>
       <Seo
-        title="Stainless Steel Work, Steel Tools and Industrial Manufacturing"
-        description="Bharat Industry delivers stainless steel work, steel tools, precision engineering, fabrication products, and industrial manufacturing solutions for buyers across automotive, construction, and process industries."
-        keywords="Bharat Industry, stainless steel work, steel tools, industrial manufacturing company, fabrication products, precision steel components, industrial engineering"
+        title="Bharat Industries Steel Manufacturer and Fabrication Company"
+        description="Bharat Industries is a steel manufacturer delivering stainless steel components, fabrication solutions, industrial parts, and precision engineering support for automotive, construction, and process industries."
+        keywords="Bharat Industries, steel manufacturer, steel fabrication company, stainless steel components, industrial steel products, precision engineering company, steel industry supplier"
         path="/"
         image={content.hero.image}
         structuredData={{
           '@context': 'https://schema.org',
           '@type': 'Organization',
-          name: 'Bharat Industry',
+          name: 'Bharat Industries',
           url: window.location.origin,
           logo: `${window.location.origin}/logo.png`,
           description:
-            'Bharat Industry manufactures stainless steel components, steel tools, fabrication systems, and industrial engineering products.',
+            'Bharat Industries manufactures stainless steel components, fabrication systems, industrial steel products, and precision engineering solutions.',
+          keywords:
+            'Bharat Industries, steel manufacturer, stainless steel components, industrial steel products, fabrication solutions',
+          industry: 'Steel industry',
           makesOffer: {
             '@type': 'Offer',
             itemOffered: {
               '@type': 'Product',
-              name: 'Stainless steel components, industrial steel tools, fabrication products',
+              name: 'Stainless steel components, industrial steel products, fabrication assemblies',
             },
           },
         }}

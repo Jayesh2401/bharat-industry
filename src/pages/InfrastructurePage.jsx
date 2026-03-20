@@ -13,8 +13,8 @@ function InfrastructurePage({ content }) {
     <div ref={ref}>
       <Seo
         title="Infrastructure and Manufacturing Facility"
-        description="Explore Bharat Industry infrastructure including CNC machinery, fabrication stations, inspection labs, and industrial production capacity for stainless steel work and engineering projects."
-        keywords="industrial infrastructure, cnc facility, stainless steel work facility, fabrication shop, engineering plant, industrial manufacturing infrastructure"
+        description="Explore Bharat Industries infrastructure including CNC machinery, fabrication stations, inspection labs, and steel manufacturing capacity for stainless steel and heavy fabrication projects."
+        keywords="Bharat Industries infrastructure, steel manufacturing facility, cnc facility, fabrication shop, stainless steel plant, industrial manufacturing infrastructure"
         path="/infrastructure"
         image={content.facilities[0]?.image}
       />

@@ -14,8 +14,8 @@ function IndustriesPage({ content }) {
     <div ref={ref}>
       <Seo
         title="Industries We Serve"
-        description="Bharat Industry supplies stainless steel work, industrial steel tools, precision components, and fabrication products for automotive, construction, oil and gas, and manufacturing sectors."
-        keywords="industries served, stainless steel work for industry, steel tools supplier, automotive components, construction fabrication, oil and gas parts"
+        description="Bharat Industries supplies stainless steel components, industrial steel products, precision parts, and fabrication solutions for automotive, construction, oil and gas, and manufacturing sectors."
+        keywords="Bharat Industries industries served, steel industry supplier, stainless steel components for industry, automotive steel parts, construction fabrication, oil and gas components"
         path="/industries"
         image={content.items[0]?.image}
       />

@@ -9,10 +9,15 @@ body {
   background:
     radial-gradient(
       circle at top left,
-      rgba(140, 106, 82, 0.14),
-      transparent 28%
+      rgba(76, 183, 255, 0.16),
+      transparent 30%
     ),
-    linear-gradient(180deg, #f5f3ee 0%, #ffffff 18%, #f8f7f4 100%);
+    radial-gradient(
+      circle at top right,
+      rgba(255, 189, 74, 0.12),
+      transparent 24%
+    ),
+    linear-gradient(180deg, #f5fcff 0%, #ffffff 18%, #eef9ff 100%);
   color: var(--color-text);
 }
 
@@ -127,10 +132,16 @@ main section {
   position: sticky;
   top: 0;
   z-index: 60;
-  background: rgba(255, 255, 255, 0.92);
-  border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+  background:
+    radial-gradient(
+      circle at left center,
+      rgba(255, 189, 74, 0.14),
+      transparent 22%
+    ),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.97), rgba(242, 251, 255, 0.96));
+  border-bottom: 1px solid var(--line-soft);
   backdrop-filter: blur(16px);
-  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.05);
+  box-shadow: var(--shadow-soft);
 }
 
 .header-topbar {
@@ -141,7 +152,7 @@ main section {
   gap: 1rem;
   font-size: 0.86rem;
   color: var(--color-textMuted);
-  border-bottom: 1px solid rgba(15, 23, 42, 0.06);
+  border-bottom: 1px solid var(--line-soft);
 }
 
 .header-topbar p,
@@ -164,31 +175,12 @@ main section {
 .logo-wrap {
   display: inline-flex;
   align-items: center;
-  gap: 0.9rem;
 }
 
 .brand-logo {
-  width: 56px;
-  height: 56px;
+  width: 100px;
+  height: 68px;
   object-fit: contain;
-  border-radius: 16px;
-  background: #fff;
-  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.08);
-}
-
-.brand-copy {
-  display: grid;
-  gap: 0.15rem;
-}
-
-.brand-copy strong {
-  color: var(--color-primary);
-  font-size: 1.08rem;
-}
-
-.brand-copy span {
-  font-size: 0.8rem;
-  color: var(--color-textMuted);
 }
 
 .desktop-nav {
@@ -216,7 +208,7 @@ main section {
 .desktop-nav a.is-active,
 .mobile-nav a.is-active {
   color: var(--color-primary);
-  background: rgba(47, 72, 88, 0.08);
+  background: rgba(23, 148, 235, 0.1);
 }
 
 .header-actions {
@@ -230,17 +222,17 @@ main section {
   width: 44px;
   height: 44px;
   border-radius: 14px;
-  border: 1px solid rgba(15, 23, 42, 0.08);
-  background: #fff;
+  border: 1px solid var(--line-mid);
+  background: linear-gradient(180deg, #ffffff, #f2fbff);
   display: grid;
   place-items: center;
   color: var(--color-primary);
-  box-shadow: 0 12px 24px rgba(15, 23, 42, 0.05);
+  box-shadow: var(--shadow-soft);
 }
 
 .phone-link:hover {
   transform: translateY(-2px);
-  border-color: rgba(47, 72, 88, 0.24);
+  border-color: rgba(23, 148, 235, 0.32);
 }
 
 .menu-btn {
@@ -248,13 +240,13 @@ main section {
   width: 48px;
   height: 48px;
   border-radius: 14px;
-  border: 1px solid rgba(15, 23, 42, 0.08);
-  background: #fff;
+  border: 1px solid var(--line-mid);
+  background: linear-gradient(180deg, #ffffff, #f2fbff);
   align-items: center;
   justify-content: center;
   flex-direction: column;
   gap: 0.28rem;
-  box-shadow: 0 12px 24px rgba(15, 23, 42, 0.05);
+  box-shadow: var(--shadow-soft);
 }
 
 .menu-btn span {
@@ -283,10 +275,10 @@ main section {
   display: none;
   margin: 0 0 1rem;
   padding: 0.75rem;
-  border: 1px solid rgba(15, 23, 42, 0.08);
+  border: 1px solid var(--line-mid);
   border-radius: 22px;
-  background: rgba(255, 255, 255, 0.96);
-  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+  background: rgba(255, 255, 255, 0.97);
+  box-shadow: var(--shadow-soft);
 }
 
 .mobile-nav.is-open {
@@ -317,20 +309,20 @@ main section {
 }
 
 .btn-primary {
-  background: var(--color-primary);
+  background: var(--gradient-brand);
   color: #fff;
-  box-shadow: 0 14px 28px rgba(47, 72, 88, 0.2);
+  box-shadow: 0 14px 30px rgba(23, 148, 235, 0.24);
 }
 
 .btn-ghost {
-  background: linear-gradient(135deg, #a18168, #8c6a52);
+  background: var(--gradient-accent);
   color: #fff;
-  box-shadow: 0 16px 32px rgba(140, 106, 82, 0.22);
+  box-shadow: 0 16px 32px rgba(255, 141, 77, 0.26);
 }
 
 .btn-outline {
   background: transparent;
-  border: 1.5px solid rgba(47, 72, 88, 0.2);
+  border: 1.5px solid rgba(23, 148, 235, 0.24);
   color: var(--color-primary);
 }
 
@@ -342,12 +334,12 @@ main section {
 
 .btn-primary:hover,
 .btn-ghost:hover {
-  border: 1.5px solid rgba(47, 72, 88, 0.22);
+  border: 1.5px solid rgba(23, 148, 235, 0.22);
   box-shadow: none;
 }
 
 .btn-outline:hover {
-  background: rgba(47, 72, 88, 0.05);
+  background: rgba(23, 148, 235, 0.06);
 }
 
 .btn-outline-light:hover {
@@ -371,7 +363,7 @@ main section {
   width: 360px;
   height: 360px;
   border-radius: 999px;
-  background: rgba(140, 106, 82, 0.18);
+  background: rgba(255, 189, 74, 0.24);
   filter: blur(20px);
   z-index: 1;
 }
@@ -393,9 +385,9 @@ main section {
   background:
     linear-gradient(
       92deg,
-      rgba(5, 15, 26, 0.88) 10%,
-      rgba(9, 31, 49, 0.55) 45%,
-      rgba(9, 31, 49, 0.2) 100%
+      rgba(7, 29, 48, 0.88) 10%,
+      rgba(17, 100, 157, 0.56) 45%,
+      rgba(76, 183, 255, 0.18) 100%
     ),
     linear-gradient(180deg, rgba(0, 0, 0, 0.08), rgba(0, 0, 0, 0.34));
 }
@@ -427,9 +419,9 @@ main section {
 
 .hero-primary-btn {
   min-width: 168px;
-  background: linear-gradient(135deg, #a7876f, #8c6a52 52%, #755742);
+  background: linear-gradient(135deg, #ffd34d, #ffb347 48%, #ff8d4d);
   border: 1px solid rgba(255, 255, 255, 0.16);
-  box-shadow: 0 18px 36px rgba(140, 106, 82, 0.26);
+  box-shadow: 0 18px 36px rgba(255, 141, 77, 0.26);
 }
 
 .hero-primary-btn:hover {
@@ -481,10 +473,10 @@ main section {
   background:
     radial-gradient(
       circle at top right,
-      rgba(140, 106, 82, 0.22),
+      rgba(255, 189, 74, 0.18),
       transparent 24%
     ),
-    linear-gradient(135deg, #2f4858, #395766 52%, #4d6470 100%);
+    linear-gradient(135deg, #0c3557, #11649d 52%, #1794eb 100%);
 }
 
 .page-hero.small {
@@ -503,7 +495,7 @@ main section {
 .section-soft {
   background: linear-gradient(
     180deg,
-    rgba(236, 231, 223, 0.92),
+    rgba(230, 246, 255, 0.92),
     rgba(255, 255, 255, 0.95)
   );
 }
@@ -516,10 +508,10 @@ main section {
   background:
     radial-gradient(
       circle at top left,
-      rgba(140, 106, 82, 0.14),
+      rgba(255, 189, 74, 0.14),
       transparent 22%
     ),
-    linear-gradient(135deg, #22313c, #2e3f4b);
+    linear-gradient(135deg, #0c3557, #11649d);
 }
 
 .section-white {
@@ -586,9 +578,9 @@ main section {
   text-align: center;
   padding: 1.7rem 1.1rem;
   border-radius: 24px;
-  background: rgba(255, 255, 255, 0.85);
-  border: 1px solid rgba(15, 23, 42, 0.06);
-  box-shadow: 0 18px 44px rgba(15, 23, 42, 0.05);
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid var(--line-soft);
+  box-shadow: var(--shadow-soft);
   transition:
     transform 0.28s ease,
     box-shadow 0.28s ease,
@@ -597,8 +589,8 @@ main section {
 
 .trust-grid article:hover {
   transform: translateY(-7px) scale(1.03);
-  border-color: rgba(140, 106, 82, 0.35);
-  box-shadow: 0 24px 48px rgba(15, 23, 42, 0.1);
+  border-color: rgba(23, 148, 235, 0.26);
+  box-shadow: var(--shadow-card);
 }
 
 .trust-grid article .accent,
@@ -635,7 +627,7 @@ main section {
   border-radius: 28px;
   overflow: hidden;
   object-fit: cover;
-  box-shadow: 0 24px 50px rgba(15, 23, 42, 0.12);
+  box-shadow: 0 24px 50px rgba(12, 53, 87, 0.14);
 }
 
 .feature-list {
@@ -649,17 +641,17 @@ main section {
   align-items: flex-start;
   gap: 0.95rem;
   padding: 1.15rem 1.2rem;
-  background: rgba(255, 255, 255, 0.82);
+  background: rgba(255, 255, 255, 0.86);
   border-radius: 20px;
-  border: 1px solid rgba(15, 23, 42, 0.06);
+  border: 1px solid var(--line-soft);
 }
 
 .product-card {
   border-radius: 26px;
   overflow: hidden;
   background: rgba(255, 255, 255, 0.96);
-  border: 1px solid rgba(15, 23, 42, 0.08);
-  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.06);
+  border: 1px solid var(--line-soft);
+  box-shadow: var(--shadow-soft);
   transition:
     transform 0.24s ease,
     border-color 0.24s ease,
@@ -668,14 +660,14 @@ main section {
 
 .product-card:hover {
   transform: translateY(-8px) scale(1.015);
-  border-color: rgba(140, 106, 82, 0.3);
-  box-shadow: 0 24px 54px rgba(15, 23, 42, 0.12);
+  border-color: rgba(23, 148, 235, 0.26);
+  box-shadow: var(--shadow-card);
 }
 
 .product-media {
   aspect-ratio: 4 / 3;
   overflow: hidden;
-  background: #dbe4ea;
+  background: linear-gradient(135deg, #d8f1ff, #fff0bf);
 }
 
 .product-media img,
@@ -740,7 +732,7 @@ main section {
   gap: 0.35rem;
   padding: 0.42rem 0.78rem;
   border-radius: 999px;
-  background: rgba(47, 72, 88, 0.08);
+  background: rgba(23, 148, 235, 0.08);
   color: var(--color-primary);
   font-size: 0.8rem;
   font-weight: 800;
@@ -763,9 +755,9 @@ main section {
 .contact-info,
 .spec-card {
   background: rgba(255, 255, 255, 0.96);
-  border: 1px solid rgba(15, 23, 42, 0.08);
+  border: 1px solid var(--line-soft);
   border-radius: 24px;
-  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.06);
+  box-shadow: var(--shadow-soft);
 }
 
 .icon-box {
@@ -783,8 +775,8 @@ main section {
 .industry-icons article:hover,
 .spec-card:hover {
   transform: translateY(-7px) scale(1.02);
-  border-color: rgba(140, 106, 82, 0.32);
-  box-shadow: 0 24px 54px rgba(15, 23, 42, 0.1);
+  border-color: rgba(23, 148, 235, 0.24);
+  box-shadow: var(--shadow-card);
 }
 
 .icon-box-light {
@@ -807,11 +799,7 @@ main section {
   margin: 0 auto 1.15rem;
   display: grid;
   place-items: center;
-  background: linear-gradient(
-    135deg,
-    rgba(47, 72, 88, 0.08),
-    rgba(140, 106, 82, 0.14)
-  );
+  background: var(--gradient-brand-soft);
   color: var(--color-primary);
 }
 
@@ -836,8 +824,8 @@ main section {
   padding: 1.7rem 1.1rem;
   border-radius: 24px;
   background: rgba(255, 255, 255, 0.96);
-  border: 1px solid rgba(15, 23, 42, 0.08);
-  box-shadow: 0 18px 44px rgba(15, 23, 42, 0.05);
+  border: 1px solid var(--line-soft);
+  box-shadow: var(--shadow-soft);
   transition:
     transform 0.28s ease,
     border-color 0.28s ease,
@@ -851,11 +839,7 @@ main section {
   border-radius: 24px;
   display: grid;
   place-items: center;
-  background: linear-gradient(
-    135deg,
-    rgba(47, 72, 88, 0.08),
-    rgba(140, 106, 82, 0.14)
-  );
+  background: var(--gradient-brand-soft);
   color: var(--color-primary);
 }
 
@@ -872,7 +856,7 @@ main section {
       rgba(255, 255, 255, 0.18),
       transparent 24%
     ),
-    linear-gradient(90deg, #8c6a52, #755742);
+    linear-gradient(90deg, #ffb347, #ff8d4d);
 }
 
 .cta-orange .container {
@@ -893,11 +877,7 @@ main section {
   border-radius: 18px;
   display: grid;
   place-items: center;
-  background: linear-gradient(
-    135deg,
-    rgba(47, 72, 88, 0.08),
-    rgba(140, 106, 82, 0.14)
-  );
+  background: var(--gradient-brand-soft);
   margin-bottom: 1.1rem;
 }
 
@@ -915,7 +895,7 @@ main section {
   display: inline-grid;
   place-items: center;
   color: #fff;
-  background: linear-gradient(135deg, #a18168, #8c6a52);
+  background: var(--gradient-accent);
   margin-bottom: 0.85rem;
   font-size: 0.88rem;
   font-weight: 800;
@@ -936,8 +916,8 @@ main section {
   width: 2px;
   background: linear-gradient(
     180deg,
-    rgba(140, 106, 82, 0.7),
-    rgba(47, 72, 88, 0.16)
+    rgba(255, 141, 77, 0.7),
+    rgba(23, 148, 235, 0.2)
   );
 }
 
@@ -966,8 +946,8 @@ main section {
   color: #fff;
   font-size: 0.84rem;
   font-weight: 800;
-  background: linear-gradient(135deg, #a18168, #8c6a52);
-  box-shadow: 0 10px 24px rgba(140, 106, 82, 0.24);
+  background: var(--gradient-accent);
+  box-shadow: 0 10px 24px rgba(255, 141, 77, 0.24);
 }
 
 .journey-card {
@@ -1012,10 +992,10 @@ main section {
 
 .empty-state {
   margin-top: 1rem;
-  border: 1px dashed rgba(15, 23, 42, 0.14);
+  border: 1px dashed rgba(23, 148, 235, 0.24);
   border-radius: 24px;
   padding: 1rem;
-  background: rgba(255, 255, 255, 0.88);
+  background: rgba(255, 255, 255, 0.9);
 }
 
 .industry-row.reverse {
@@ -1073,7 +1053,7 @@ main section {
 .detail-image {
   aspect-ratio: 4 / 3;
   min-height: 420px;
-  background: #dbe4ea;
+  background: linear-gradient(135deg, #d8f1ff, #fff0bf);
 }
 
 .product-detail-copy h2 {
@@ -1091,7 +1071,7 @@ main section {
   padding: 1rem;
   border-radius: 22px;
   background: rgba(255, 255, 255, 0.9);
-  border: 1px solid rgba(15, 23, 42, 0.08);
+  border: 1px solid var(--line-soft);
 }
 
 .detail-stats strong,
@@ -1131,7 +1111,7 @@ main section {
   display: inline-flex;
   padding: 0.35rem 0.65rem;
   border-radius: 999px;
-  background: rgba(47, 72, 88, 0.08);
+  background: rgba(23, 148, 235, 0.08);
   color: var(--color-primary);
   font-size: 0.75rem;
   font-weight: 800;
@@ -1144,7 +1124,7 @@ main section {
 .industry-showcase-image {
   aspect-ratio: 5 / 4;
   min-height: 360px;
-  background: #dbe4ea;
+  background: linear-gradient(135deg, #d8f1ff, #fff0bf);
 }
 
 .machinery-list {
@@ -1159,7 +1139,7 @@ main section {
   gap: 0.6rem;
   padding: 0.85rem 1rem;
   border-radius: 18px;
-  background: rgba(248, 250, 252, 0.92);
+  background: rgba(241, 249, 255, 0.96);
 }
 
 .contact-layout {
@@ -1184,7 +1164,7 @@ main section {
 
 input,
 textarea {
-  border: 1px solid rgba(15, 23, 42, 0.1);
+  border: 1px solid rgba(23, 148, 235, 0.18);
   border-radius: 16px;
   padding: 0.85rem 0.95rem;
   font: inherit;
@@ -1208,11 +1188,7 @@ textarea {
   border-radius: 24px;
   display: grid;
   place-items: center;
-  background: linear-gradient(
-    135deg,
-    rgba(47, 72, 88, 0.08),
-    rgba(140, 106, 82, 0.12)
-  );
+  background: var(--gradient-brand-soft);
   color: var(--color-textMuted);
 }
 
@@ -1237,10 +1213,10 @@ textarea {
   background:
     radial-gradient(
       circle at top left,
-      rgba(140, 106, 82, 0.15),
+      rgba(255, 189, 74, 0.14),
       transparent 20%
     ),
-    linear-gradient(180deg, #22313c, #1b2730);
+    linear-gradient(180deg, #0c3557, #092843);
   color: #fff;
   padding: 4.5rem 0 1.8rem;
 }
@@ -1263,7 +1239,7 @@ textarea {
 .footer-grid a,
 .footer-grid span,
 .footer-grid p {
-  color: #94a3b8;
+  color: #b5d4ea;
 }
 
 .footer-grid a:hover {
@@ -1282,7 +1258,7 @@ textarea {
 
 .footer-bottom {
   margin-top: 1.7rem;
-  border-top: 1px solid rgba(148, 163, 184, 0.22);
+  border-top: 1px solid rgba(181, 212, 234, 0.24);
   padding-top: 1rem;
   display: flex;
   align-items: center;
@@ -1299,7 +1275,7 @@ textarea {
   width: 38px;
   height: 38px;
   border-radius: 12px;
-  border: 1px solid rgba(148, 163, 184, 0.25);
+  border: 1px solid rgba(181, 212, 234, 0.3);
   display: grid;
   place-items: center;
 }
@@ -1373,10 +1349,6 @@ textarea {
   .brand-logo {
     width: 48px;
     height: 48px;
-  }
-
-  .brand-copy span {
-    display: none;
   }
 
   .two-col,
